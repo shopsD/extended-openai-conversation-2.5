@@ -1,7 +1,7 @@
 # EOAIC2: Extended OpenAI Conversation 2
 
 [![hacs_badge](https://img.shields.io/badge/HACS-Custom-orange.svg)](https://github.com/hacs/integration)
-[![GitHub Release](https://img.shields.io/github/v/release/outsharked/extended-openai-conversation-2)](https://github.com/outsharked/extended-openai-conversation-2/releases)
+[![GitHub Release](https://img.shields.io/github/v/release/shopsD/extended-openai-conversation-2)](https://github.com/shopsD/extended-openai-conversation-2/releases)
 
 This is custom component of Home Assistant.
 
@@ -42,11 +42,11 @@ general, you just have to let model know what devices you have by
 
 ### HACS (recommended)
 
-[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=outsharked&repository=extended-openai-conversation-2&category=integration)
+[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=shopsD&repository=extended-openai-conversation-2&category=integration)
 
 1. Click the button above, or in Home Assistant go to HACS > Integrations > ⋮
    (top right) > Custom repositories and add repository URL
-   `https://github.com/outsharked/extended-openai-conversation-2`, category
+   `https://github.com/shopsD/extended-openai-conversation-2`, category
    `Integration`
 2. Find "Extended OpenAI Conversation" in HACS and install it
 
@@ -116,6 +116,9 @@ and restart Home Assistant. That's it.
 
 After installed, you need to expose entities from
 "http://{your-home-assistant}/config/voice-assistants/expose".
+
+## Supporting Integrations
+A conversation card that is great to use with this integration is [Conversation Chat Card](https://github.com/shopsD/HomeAssistant-Conversation-Chat-Card)
 
 ## Examples
 
@@ -338,7 +341,7 @@ Reserved Parameters:
 
 - `delay`: If specified, function will be executed in background after a delay.
   See
-  [example](https://github.com/outsharked/extended-openai-conversation-2/tree/develop/examples/function/timer).
+  [example](https://github.com/shopsD/extended-openai-conversation-2/tree/develop/examples/function/timer).
   - ```yaml
     delay:
       type: object
@@ -378,7 +381,7 @@ directory. You can download skills from the repository or create your own.
    - Select skills to enable from the list
 
 For detailed information about creating and managing skills, see
-[Skills Documentation](https://github.com/outsharked/extended-openai-conversation-2/tree/develop/examples/skills).
+[Skills Documentation](https://github.com/shopsD/extended-openai-conversation-2/tree/develop/examples/skills).
 
 ## Function Usage
 
@@ -392,7 +395,7 @@ able to let OpenAI call your function.
 #### 1-1. Get current weather
 
 For real world example, see
-[weather](https://github.com/outsharked/extended-openai-conversation-2/tree/develop/examples/function/weather).<br/>
+[weather](https://github.com/shopsD/extended-openai-conversation-2/tree/develop/examples/function/weather).<br/>
 This is just an example from
 [OpenAI documentation](https://platform.openai.com/docs/guides/function-calling/common-use-cases)
 
@@ -927,7 +930,7 @@ The MCP functions are embedded in and automatically provided to the agent when a
 ## Practical Usage
 
 See more practical
-[examples](https://github.com/outsharked/extended-openai-conversation-2/tree/develop/examples).
+[examples](https://github.com/shopsD/extended-openai-conversation-2/tree/develop/examples).
 
 For comprehensive documentation, visit
 [https://extended-openai-conversation.mintlify.app](https://extended-openai-conversation.mintlify.app).
